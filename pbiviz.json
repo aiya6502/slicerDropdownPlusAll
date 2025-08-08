@@ -1,0 +1,32 @@
+{
+    "visual": {
+		"script": "visual.ts",	
+        "name": "slicerDropdownPlusAll",
+        "displayName": "slicerDropdownPlusAll",
+        "guid": "slicerDropdownPlusAll9394535412345",
+        "visualClassName": "slicerDropdownPlusAll",
+        "version": "1.0.0.0",
+        "description": "Smart dropdown slicer with built-in 'All' and single-select support",
+        "supportUrl": "https://community.powerbi.com",
+        "gitHubUrl": "https://github.com/aiya6502/slicerDropdownPlusAll",
+		"type": "slicer"
+    },
+    "apiVersion": "5.3.0",
+    "author": {
+        "name": "Lawrence Ma",
+        "email": "smallcherry321@gmail.com"
+    },
+    "assets": {
+        "icon": "assets/icon.png"
+    },
+    "externalJS": [],
+    "style": "style/visual.less",
+    "capabilities": "capabilities.json",
+    "dependencies": {
+        "powerbi-visuals-api": "^5.3.0",
+        "powerbi-visuals-utils-interactivityutils": "^5.8.0"
+    },
+	"filtering": {
+		"support": "general"
+	}
+}
